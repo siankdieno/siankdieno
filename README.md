@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Siank
 
-<!--
-**siankdieno/siankdieno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Game Audio Designer & Technical Sound Designer** *Bridging the gap between creative sound art, interactive audio middleware, and clean engine implementation.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack & Toolset
+
+I specialize in decoupling audio logic from core physics systems to build dynamic, responsive, and performance-optimized soundscapes.
+
+| Domain | Technologies & Tools |
+|---|---|
+| **Audio Middleware** | FMOD Studio |
+| **Engines & Scripting** | Unity 6, C# (Audio APIs, Raycasting, Physics Triggers) |
+| **Digital Audio Workstations** | REAPER, FL Studio |
+| **Web Dev & Automation** | JavaScript, HTML5, CSS3, Python, Bash Scripts |
+| **Environment & Infrastructure** | Linux (KDE Neon), Self-Hosted Linux Servers (Home Assistant, Docker) |
+
+---
+
+*“Logic will get you from A to Z; imagination and dynamic mixing will get you everywhere.”*
