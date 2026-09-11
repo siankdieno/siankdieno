@@ -1,6 +1,6 @@
 # Hi, I'm Siank
 
-**Technical Sound Designer** *I'm the guy who is banging pots and pans at home and making my neighbors go crazy.*
+**Technical Sound Designer** | *I'm that guy who bangs pots and pans at home and drives the neighbors crazy just to make sounds.*
 
 ---
 
@@ -16,4 +16,4 @@ My thing is to work with the audio logic from core physics systems to build dyna
 
 ---
 
-*Gives a great sound for a scene and a memory for the rest of your life.*
+*Provide incredible sound for a scene and a memory that will last a lifetime.*
