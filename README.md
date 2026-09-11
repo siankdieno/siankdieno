@@ -16,4 +16,4 @@ My thing is to work with the audio logic from core physics systems to build dyna
 
 ---
 
-*Provide incredible sound for a scene and a memory that will last a lifetime.*
+*Provide a great sound for some scenes and get a memory that will last a lifetime.*
